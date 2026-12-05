@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Study Siblings — Near-peer Learning and Mentorship for Grade 7 to 9 learners.">
+  <title>The Study Siblings | Learn Together</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#home" class="brand" onclick="navigateTo('home'); return false;">
+        <span class="brand-icon">✦</span>
+        <span>THE STUDY <strong>SIBLINGS</strong></span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#home" onclick="navigateTo('home'); return false;">Home</a>
+        <a href="#subjects" onclick="navigateTo('subjects'); return false;">Subjects</a>
+        <a href="#mentors" onclick="navigateTo('mentors'); return false;">Mentors</a>
+      </nav>
+
+      <a href="#subjects" class="nav-button"
+         onclick="navigateTo('subjects'); return false;">
+        Start Learning
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME PAGE -->
+    <div id="homePage">
+
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <span class="eyebrow">LEARN • GROW • SUCCEED</span>
+
+          <h1>Learning is better <span>together.</span></h1>
+
+          <p>
+            Welcome to The Study Siblings — a learning and mentorship
+            space where students build confidence, understand concepts
+            and grow together.
+          </p>
+
+          <div class="hero-buttons">
+            <button class="primary-button" onclick="navigateTo('subjects')">
+              Explore Subjects <span>→</span>
+            </button>
+
+            <button class="secondary-button" onclick="navigateTo('mentors')">
+              Meet Our Mentors
+            </button>
+          </div>
+
+          <div class="hero-small-text">
+            <span>✦</span> Made for curious minds in Grades 7–9
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-card visual-card-main">
+            <div class="visual-icon">📚</div>
+            <h3>Your learning journey starts here.</h3>
+            <p>Explore. Practise. Improve.</p>
+          </div>
+
+          <div class="floating-card floating-one">
+            <span>🧪</span> Science made easier
+          </div>
+
+          <div class="floating-card floating-two">
+            <span>🌱</span> Grow at your pace
+          </div>
+
+          <div class="decorative-circle circle-one"></div>
+          <div class="decorative-circle circle-two"></div>
+        </div>
+      </section>
+
+      <!-- WELCOME / ROLE SELECTOR -->
+      <section class="welcome-section">
+        <div class="welcome-card">
+          <div>
+            <span class="eyebrow">WELCOME TO OUR COMMUNITY</span>
+            <h2>Let's get you started!</h2>
+            <p id="welcomeMessage">
+              Choose your role to personalise your welcome.
+            </p>
+          </div>
+
+          <div class="role-control">
+            <label for="roleSelect">I am a:</label>
+            <select id="roleSelect">
+              <option value="Student">Student</option>
+              <option value="Parent">Parent</option>
+              <option value="Mentor">Mentor</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUBJECTS -->
+      <section class="section" id="subjects">
+        <div class="section-heading">
+          <span class="eyebrow">OUR LEARNING AREAS</span>
+          <h2>Explore your <span>subjects.</span></h2>
+          <p>
+            Build your understanding of Integrated Science through
+            Biology, Chemistry and Physics.
+          </p>
+        </div>
+
+        <div class="subject-grid">
+
+          <article class="subject-card biology-card">
+            <div class="subject-icon">🌿</div>
+            <span class="subject-grade">GRADE 7–9</span>
+            <h3>Biology</h3>
+            <p>
+              Discover living organisms, their structures, functions
+              and relationships with the environment.
+            </p>
+            <button onclick="showSubject('biology')" class="card-button">
+              Explore Biology <span>→</span>
+            </button>
+          </article>
+
+          <article class="subject-card chemistry-card">
+            <div class="subject-icon">🧪</div>
+            <span class="subject-grade">GRADE 7–9</span>
+            <h3>Chemistry</h3>
+            <p>
+              Understand matter, materials, chemical changes
+              and everyday substances.
+            </p>
+            <button onclick="showSubject('chemistry')" class="card-button">
+              Explore Chemistry <span>→</span>
+            </button>
+          </article>
+
+          <article class="subject-card physics-card">
+            <div class="subject-icon">⚡</div>
+            <span class="subject-grade">GRADE 7–9</span>
+            <h3>Physics</h3>
+            <p>
+              Discover energy, forces, motion, measurement
+              and electricity.
+            </p>
+            <button onclick="showSubject('physics')" class="card-button">
+              Explore Physics <span>→</span>
+            </button>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="how-section">
+        <div class="section-heading">
+          <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+          <h2>Learning made <span>simple.</span></h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <div class="step-icon">📖</div>
+            <h3>Choose a subject</h3>
+            <p>Select Biology, Chemistry or Physics and explore the available topics.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <div class="step-icon">💡</div>
+            <h3>Learn the concepts</h3>
+            <p>Read lesson notes, understand key terms and review learning objectives.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <div class="step-icon">✍️</div>
+            <h3>Test yourself</h3>
+            <p>Attempt short quizzes and mark lessons as completed.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- MENTORS -->
+      <section class="section mentors-section" id="mentors">
+        <div class="section-heading">
+          <span class="eyebrow">MEET YOUR SUPPORT SYSTEM</span>
+          <h2>Meet our <span>mentors.</span></h2>
+          <p>
+            Learning is easier when someone is there to guide you.
+            Explore our mentor roster and choose a mentor.
+          </p>
+        </div>
+
+        <div class="mentor-grid" id="mentorGrid"></div>
+
+        <p class="mentor-feedback" id="mentorFeedback" aria-live="polite"></p>
+      </section>
+
+      <!-- CALL TO ACTION -->
+      <section class="final-cta">
+        <div>
+          <span class="eyebrow">READY TO BEGIN?</span>
+          <h2>Your next learning adventure starts now.</h2>
+          <p>Choose a subject and take the first step.</p>
+        </div>
+
+        <button class="cta-button" onclick="navigateTo('subjects')">
+          Start Learning →
+        </button>
+      </section>
+
+    </div>
+
+    <!-- SUBJECT PAGE -->
+    <section id="subjectPage" class="content-page" hidden>
+      <div class="page-container">
+
+        <button class="back-button" onclick="navigateTo('subjects')">
+          ← Back to subjects
+        </button>
+
+        <div id="subjectHero" class="subject-hero">
+          <span class="eyebrow">YOUR LEARNING AREA</span>
+          <h1 id="subjectTitle">Explore Biology</h1>
+          <p id="subjectDescription"></p>
+        </div>
+
+        <div class="topic-section">
+          <div class="topic-heading">
+            <div>
+              <span class="eyebrow">BUILD YOUR FOUNDATION</span>
+              <h2>Foundation topics</h2>
+              <p>Explore the topics from Grades 7 and 8.</p>
+            </div>
+          </div>
+
+          <div class="topic-grid" id="foundationTopics"></div>
+        </div>
+
+        <div class="topic-section">
+          <div class="topic-heading">
+            <div>
+              <span class="eyebrow">TAKE THE NEXT STEP</span>
+              <h2>Grade 9 topics</h2>
+              <p>Develop your understanding with these topics.</p>
+            </div>
+          </div>
+
+          <div class="topic-grid" id="grade9Topics"></div>
+        </div>
+
+        <div class="subject-mentor-cta">
+          <div>
+            <h3>Need someone to guide you?</h3>
+            <p>Meet our mentors and choose someone to support your learning.</p>
+          </div>
+          <button class="primary-button" onclick="navigateTo('mentors')">
+            Meet the Mentors →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LESSON PAGE -->
+    <section id="lessonPage" class="content-page" hidden>
+      <div class="page-container lesson-container">
+
+        <button class="back-button" onclick="backToSubject()">
+          ← Back to topics
+        </button>
+
+        <div class="lesson-header">
+          <span class="eyebrow" id="lessonGrade"></span>
+          <h1 id="lessonTitle"></h1>
+          <p id="lessonSummary"></p>
+        </div>
+
+        <div class="lesson-layout">
+
+          <div class="lesson-main">
+
+            <section class="lesson-panel">
+              <span class="panel-label">01 — LEARNING OBJECTIVES</span>
+              <h2>What you will learn</h2>
+              <ul id="lessonObjectives" class="objectives-list"></ul>
+            </section>
+
+            <section class="lesson-panel">
+              <span class="panel-label">02 — LESSON NOTES</span>
+              <h2>Understand the topic</h2>
+              <div id="lessonNotes"></div>
+            </section>
+
+            <section class="lesson-panel">
+              <span class="panel-label">03 — KEY VOCABULARY</span>
+              <h2>Important terms</h2>
+              <div id="lessonTerms" class="terms-container"></div>
+            </section>
+
+            <section class="lesson-panel quiz-panel">
+              <span class="panel-label">04 — CHECK YOUR UNDERSTANDING</span>
+              <h2>Quick knowledge check</h2>
+
+              <p id="quizQuestion" class="quiz-question"></p>
+
+              <div id="quizOptions" class="quiz-options"></div>
+
+              <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+
+              <div class="quiz-actions">
+                <button id="submitQuiz" class="primary-button">
+                  Submit Answer
+                </button>
+
+                <button id="retryQuiz" class="secondary-button hidden">
+                  Try Again
+                </button>
+              </div>
+            </section>
+
+            <section class="completion-panel">
+              <div>
+                <h2>Finished this lesson?</h2>
+                <p>Mark it as completed to track your progress.</p>
+                <p id="completionMessage" aria-live="polite"></p>
+              </div>
+
+              <button id="completeLesson" class="complete-button">
+                Mark Lesson as Complete
+              </button>
+            </section>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <a href="#home" class="brand footer-brand"
+         onclick="navigateTo('home'); return false;">
+        <span class="brand-icon">✦</span>
+        <span>THE STUDY <strong>SIBLINGS</strong></span>
+      </a>
+
+      <p>Near-peer Learning &amp; Mentorship</p>
+      <p class="copyright">
+        © <span id="currentYear"></span> The Study Siblings. Learn together. Grow together.
+      </p>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
